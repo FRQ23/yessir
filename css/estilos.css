@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Special+Elite&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  --bg: #1a140e;
+  --card-bg: #f5e6c8;
+  --text-dark: #2a1f14;
+  --text-med: #5a4a38;
+  --text-muted: #9a8a6e;
+  --text-on-dark: #d4c4a8;
+  --gold: #b8860b;
+  --brown: #8b4513;
+  --burgundy: #722f37;
+  --olive: #556b2f;
+  --copper: #b87333;
+  --rust: #a0522d;
+  --wine: #5c2028;
+  --navy: #2c3e50;
+  --line: #c49a6c;
+  --line-dk: #8b7355;
+  --border: #c49a6c;
+  --cw: 250px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Crimson Pro', Georgia, serif;
+  background: transparent;
+  color: var(--text-on-dark);
+}
+
+/* ==================== VIEWPORT ==================== */
+.viewport {
+  overflow-x: auto;
+  overflow-y: hidden;
+  height: 100vh;
+  cursor: grab;
+}
+
+.viewport:active { cursor: grabbing; }
+.viewport::-webkit-scrollbar { height: 8px; }
+.viewport::-webkit-scrollbar-track { background: var(--bg); }
+.viewport::-webkit-scrollbar-thumb { background: var(--line-dk); border-radius: 4px; }
+
+/* ==================== TIMELINE STRIP ==================== */
+.timeline-strip {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 100%;
+  min-height: 660px;
+  padding: 0 60px;
+  width: max-content;
+}
+
+/* Horizontal center line */
+.timeline-strip::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0; right: 0;
+  height: 2px;
+  background: var(--line);
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+/* ==================== ERA DIVIDERS ==================== */
+.era-divider {
+  position: relative;
+  z-index: 5;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  text-align: center;
+  margin: 0 6px;
+}
+
+.era-badge {
+  background: var(--bg);
+  border: 2px solid var(--gold);
+  border-radius: 50px;
+  padding: 0.5rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.era-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 1px;
+}
+
+.era-name {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.55rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.era-years {
+  font-family: 'IM Fell English', serif;
+  font-size: 0.5rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* Era badge color overrides */
+[data-era="prehistoria"] .era-badge { border-color: var(--rust); }
+[data-era="prehistoria"] .era-num { color: var(--rust); }
+[data-era="medieval"] .era-badge { border-color: var(--gold); }
+[data-era="industrial"] .era-badge { border-color: var(--copper); }
+[data-era="industrial"] .era-num { color: var(--copper); }
+[data-era="fundamentos"] .era-badge { border-color: var(--burgundy); }
+[data-era="fundamentos"] .era-num { color: var(--burgundy); }
+[data-era="consolidacion"] .era-badge { border-color: var(--navy); }
+[data-era="consolidacion"] .era-num { color: var(--navy); }
+[data-era="microprocesador"] .era-badge { border-color: var(--olive); }
+[data-era="microprocesador"] .era-num { color: var(--olive); }
+[data-era="internet"] .era-badge { border-color: var(--brown); }
+[data-era="internet"] .era-num { color: var(--brown); }
+[data-era="movil"] .era-badge { border-color: var(--wine); }
+[data-era="movil"] .era-num { color: var(--wine); }
+[data-era="ia"] .era-badge { border-color: var(--burgundy); }
+[data-era="ia"] .era-num { color: var(--burgundy); }
+
+/* ==================== EVENT WRAPPER ==================== */
+.ev {
+  position: relative;
+  flex: 0 0 var(--cw);
+  display: flex;
+  height: 100%;
+  z-index: 1;
+  margin: 0 5px;
+}
+
+.ev.up {
+  align-items: flex-start;
+  padding-top: 10px;
+  padding-bottom: calc(50% + 18px);
+}
+
+.ev.down {
+  align-items: flex-end;
+  padding-top: calc(50% + 18px);
+  padding-bottom: 10px;
+}
+
+/* Dot removed */
+
+/* Thin vertical connector from card to line */
+.ev::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  background: var(--line);
+  z-index: 1;
+}
+
+.ev.up::after {
+  bottom: calc(50% + 5px);
+  height: 18px;
+}
+
+.ev.down::after {
+  top: calc(50% + 5px);
+  height: 18px;
+}
+
+
+/* ==================== CARD ==================== */
+.card {
+  width: var(--cw);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.7rem 0.8rem;
+  box-shadow: 0 3px 14px rgba(42, 31, 20, 0.3);
+  position: relative;
+  overflow: hidden;
+  color: var(--text-dark);
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--copper), var(--gold));
+  opacity: 0.7;
+}
+
+/* Per-era top accent */
+[data-era="prehistoria"] .card::before { background: linear-gradient(90deg, var(--rust), var(--copper), var(--rust)); }
+[data-era="medieval"] .card::before { background: linear-gradient(90deg, var(--gold), var(--copper), var(--gold)); }
+[data-era="industrial"] .card::before { background: linear-gradient(90deg, var(--copper), var(--rust), var(--copper)); }
+[data-era="fundamentos"] .card::before { background: linear-gradient(90deg, var(--burgundy), var(--wine), var(--burgundy)); }
+[data-era="consolidacion"] .card::before { background: linear-gradient(90deg, var(--navy), var(--olive), var(--navy)); }
+[data-era="microprocesador"] .card::before { background: linear-gradient(90deg, var(--olive), var(--copper), var(--olive)); }
+[data-era="internet"] .card::before { background: linear-gradient(90deg, var(--brown), var(--gold), var(--brown)); }
+[data-era="movil"] .card::before { background: linear-gradient(90deg, var(--wine), var(--burgundy), var(--wine)); }
+[data-era="ia"] .card::before { background: linear-gradient(90deg, var(--burgundy), var(--gold), var(--burgundy)); }
+
+.card-date {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+  color: var(--brown);
+}
+
+/* Per-era date colors */
+[data-era="prehistoria"] .card-date { color: var(--rust); }
+[data-era="medieval"] .card-date { color: var(--gold); }
+[data-era="industrial"] .card-date { color: var(--copper); }
+[data-era="fundamentos"] .card-date { color: var(--burgundy); }
+[data-era="consolidacion"] .card-date { color: var(--navy); }
+[data-era="microprocesador"] .card-date { color: var(--olive); }
+[data-era="internet"] .card-date { color: var(--brown); }
+[data-era="movil"] .card-date { color: var(--wine); }
+[data-era="ia"] .card-date { color: var(--burgundy); }
+
+.card-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+.card-author {
+  font-family: 'IM Fell English', serif;
+  font-size: 0.68rem;
+  color: var(--text-med);
+  margin-bottom: 0.4rem;
+  font-style: italic;
+}
+
+.card-image {
+  width: 100%;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 3px;
+  margin-bottom: 0.35rem;
+  border: 1px solid var(--border);
+  padding: 3px;
+  background: #f0e4cc;
+}
+
+.card-body {
+  font-size: 0.68rem;
+  color: var(--text-med);
+  line-height: 1.5;
+  margin-bottom: 0.35rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-impact {
+  display: inline-block;
+  font-family: 'Special Elite', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 2px;
+  border: 1px solid;
+}
+
+.impact-alto { color: var(--olive); border-color: var(--olive); background: rgba(85,107,47,.08); }
+.impact-revolucionario { color: var(--burgundy); border-color: var(--burgundy); background: rgba(114,47,55,.08); }
+.impact-fundamental { color: var(--brown); border-color: var(--brown); background: rgba(139,69,19,.08); }
+.impact-transformador { color: var(--gold); border-color: var(--gold); background: rgba(184,134,11,.08); }
+.impact-critico { color: var(--wine); border-color: var(--wine); background: rgba(92,32,40,.08); }
+

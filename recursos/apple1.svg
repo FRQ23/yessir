@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><rect width="200" height="160" rx="6" fill="#f5e6c8"/><rect x="4" y="4" width="192" height="152" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+<rect x="30" y="10" width="140" height="85" rx="4" fill="#ede0c0" stroke="#556b2f" stroke-width="2"/>
+<rect x="38" y="18" width="124" height="60" rx="2" fill="#d4c0a0"/>
+<g stroke="#556b2f" stroke-width="0.5"><line x1="42" y1="30" x2="155" y2="30"/><line x1="42" y1="38" x2="148" y2="38"/><line x1="42" y1="46" x2="150" y2="46"/><line x1="42" y1="54" x2="130" y2="54"/><line x1="42" y1="62" x2="145" y2="62"/><line x1="42" y1="70" x2="120" y2="70"/></g>
+<rect x="55" y="80" width="50" height="10" rx="1" fill="#c49a6c" stroke="#8b4513" stroke-width="0.5"/>
+<rect x="115" y="80" width="35" height="10" rx="1" fill="#c49a6c" stroke="#8b4513" stroke-width="0.5"/>
+<text x="100" y="118" font-family="Georgia,serif" font-size="14" fill="#556b2f" text-anchor="middle" font-weight="bold">$666.66</text>
+<text x="100" y="138" font-family="Georgia,serif" font-size="8" fill="#5a3e28" text-anchor="middle" font-style="italic">Wozniak y Jobs — Garaje 1976</text></svg>

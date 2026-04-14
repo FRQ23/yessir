@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="6" fill="#f5e6c8"/>
+  <rect x="6" y="6" width="188" height="188" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+  <text x="100" y="28" font-family="Georgia,serif" font-size="9" fill="#8b4513" text-anchor="middle" font-style="italic">Arquitectura Von Neumann</text>
+  <line x1="40" y1="34" x2="160" y2="34" stroke="#c49a6c" stroke-width="0.5"/>
+  <rect x="60" y="40" width="80" height="28" rx="3" fill="#ede0c0" stroke="#722f37" stroke-width="1.5"/>
+  <text x="100" y="58" font-family="Georgia,serif" font-size="8" fill="#722f37" text-anchor="middle" font-weight="bold">CPU</text>
+  <rect x="65" y="44" width="30" height="20" rx="2" fill="none" stroke="#8b4513" stroke-width="0.5"/>
+  <text x="80" y="56" font-family="Georgia,serif" font-size="5" fill="#8b4513" text-anchor="middle">ALU</text>
+  <rect x="105" y="44" width="30" height="20" rx="2" fill="none" stroke="#8b4513" stroke-width="0.5"/>
+  <text x="120" y="56" font-family="Georgia,serif" font-size="5" fill="#8b4513" text-anchor="middle">CU</text>
+  <line x1="100" y1="68" x2="100" y2="80" stroke="#5a3e28" stroke-width="1.5"/>
+  <rect x="30" y="80" width="140" height="15" rx="2" fill="#b8860b" opacity="0.2" stroke="#b8860b" stroke-width="1"/>
+  <text x="100" y="91" font-family="Georgia,serif" font-size="7" fill="#b8860b" text-anchor="middle" font-weight="bold">BUS DE DATOS</text>
+  <line x1="55" y1="95" x2="55" y2="107" stroke="#5a3e28" stroke-width="1"/>
+  <line x1="145" y1="95" x2="145" y2="107" stroke="#5a3e28" stroke-width="1"/>
+  <line x1="100" y1="95" x2="100" y2="107" stroke="#5a3e28" stroke-width="1"/>
+  <rect x="25" y="107" width="60" height="28" rx="3" fill="#ede0c0" stroke="#556b2f" stroke-width="1.2"/>
+  <text x="55" y="124" font-family="Georgia,serif" font-size="7" fill="#556b2f" text-anchor="middle" font-weight="bold">MEMORIA</text>
+  <rect x="115" y="107" width="60" height="28" rx="3" fill="#ede0c0" stroke="#8b4513" stroke-width="1.2"/>
+  <text x="145" y="118" font-family="Georgia,serif" font-size="6" fill="#8b4513" text-anchor="middle">INPUT/</text>
+  <text x="145" y="130" font-family="Georgia,serif" font-size="6" fill="#8b4513" text-anchor="middle">OUTPUT</text>
+  <rect x="75" y="107" width="50" height="28" rx="3" fill="#ede0c0" stroke="#722f37" stroke-width="1"/>
+  <text x="100" y="118" font-family="Georgia,serif" font-size="5" fill="#722f37" text-anchor="middle">Programa</text>
+  <text x="100" y="128" font-family="Georgia,serif" font-size="5" fill="#722f37" text-anchor="middle">+ Datos</text>
+  <text x="100" y="152" font-family="Georgia,serif" font-size="7" fill="#5a3e28" text-anchor="middle" font-style="italic">Programa almacenado en memoria</text>
+  <text x="100" y="165" font-family="Georgia,serif" font-size="6" fill="#8a7a68" text-anchor="middle">Base de todas las computadoras modernas</text>
+  <text x="100" y="180" font-family="'Special Elite',monospace" font-size="10" fill="#8b4513" text-anchor="middle">1945</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="6" fill="#f5e6c8"/>
+  <rect x="6" y="6" width="188" height="188" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+  <text x="100" y="26" font-family="Georgia,serif" font-size="9" fill="#8b4513" text-anchor="middle" font-style="italic">IBM PC — Modelo 5150</text>
+  <line x1="40" y1="32" x2="160" y2="32" stroke="#c49a6c" stroke-width="0.5"/>
+  <rect x="42" y="38" width="116" height="78" rx="5" fill="#d4c0a0" stroke="#5a3e28" stroke-width="2"/>
+  <rect x="50" y="46" width="100" height="58" rx="3" fill="#3e2c1a"/>
+  <text x="100" y="64" font-family="monospace" font-size="8" fill="#556b2f" text-anchor="middle">C:\&gt; dir</text>
+  <text x="100" y="76" font-family="monospace" font-size="6" fill="#556b2f" text-anchor="middle" opacity="0.8">COMMAND.COM</text>
+  <text x="100" y="86" font-family="monospace" font-size="6" fill="#556b2f" text-anchor="middle" opacity="0.8">AUTOEXEC.BAT</text>
+  <text x="100" y="96" font-family="monospace" font-size="8" fill="#556b2f" text-anchor="middle">_</text>
+  <rect x="72" y="118" width="56" height="4" rx="2" fill="#c49a6c"/>
+  <rect x="92" y="122" width="16" height="12" rx="1" fill="#d4c0a0" stroke="#8b7355" stroke-width="0.5"/>
+  <rect x="78" y="134" width="44" height="3" rx="1" fill="#c49a6c"/>
+  <rect x="48" y="142" width="104" height="18" rx="3" fill="#d4c0a0" stroke="#5a3e28" stroke-width="1"/>
+  <rect x="54" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/><rect x="61" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/>
+  <rect x="68" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/><rect x="75" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/>
+  <rect x="82" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/><rect x="89" y="146" width="25" height="3" rx="0.5" fill="#c49a6c"/>
+  <rect x="116" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/><rect x="123" y="146" width="5" height="3" rx="0.5" fill="#c49a6c"/>
+  <rect x="54" y="152" width="5" height="3" rx="0.5" fill="#c49a6c"/><rect x="61" y="152" width="5" height="3" rx="0.5" fill="#c49a6c"/>
+  <rect x="68" y="152" width="5" height="3" rx="0.5" fill="#c49a6c"/><rect x="75" y="152" width="5" height="3" rx="0.5" fill="#c49a6c"/>
+  <text x="100" y="175" font-family="Georgia,serif" font-size="6" fill="#8a7a68" text-anchor="middle" font-style="italic">Intel 8088 + MS-DOS — Arquitectura abierta</text>
+  <text x="100" y="188" font-family="'Special Elite',monospace" font-size="10" fill="#8b4513" text-anchor="middle">1981</text>
+</svg>

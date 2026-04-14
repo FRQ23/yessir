@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="6" fill="#f5e6c8"/>
+  <rect x="6" y="6" width="188" height="188" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+  <text x="100" y="26" font-family="Georgia,serif" font-size="9" fill="#8b4513" text-anchor="middle" font-style="italic">AlphaGo — DeepMind</text>
+  <line x1="40" y1="32" x2="160" y2="32" stroke="#c49a6c" stroke-width="0.5"/>
+  <circle cx="100" cy="82" r="35" fill="none" stroke="#722f37" stroke-width="2"/>
+  <circle cx="100" cy="82" r="25" fill="none" stroke="#722f37" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="100" cy="82" r="15" fill="none" stroke="#8b4513" stroke-width="1.5"/>
+  <circle cx="100" cy="82" r="4" fill="#722f37"/>
+  <line x1="100" y1="47" x2="100" y2="57" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="100" y1="107" x2="100" y2="117" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="65" y1="82" x2="75" y2="82" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="125" y1="82" x2="135" y2="82" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="76" y1="58" x2="82" y2="64" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="118" y1="100" x2="124" y2="106" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="124" y1="58" x2="118" y2="64" stroke="#722f37" stroke-width="1.5"/>
+  <line x1="82" y1="100" x2="76" y2="106" stroke="#722f37" stroke-width="1.5"/>
+  <circle cx="100" cy="47" r="3" fill="#8b4513"/><circle cx="100" cy="117" r="3" fill="#8b4513"/>
+  <circle cx="65" cy="82" r="3" fill="#8b4513"/><circle cx="135" cy="82" r="3" fill="#8b4513"/>
+  <circle cx="76" cy="58" r="3" fill="#8b4513"/><circle cx="124" cy="58" r="3" fill="#8b4513"/>
+  <circle cx="76" cy="106" r="3" fill="#8b4513"/><circle cx="124" cy="106" r="3" fill="#8b4513"/>
+  <text x="100" y="142" font-family="Georgia,serif" font-size="14" fill="#722f37" text-anchor="middle" font-weight="bold">A.I.</text>
+  <text x="100" y="158" font-family="Georgia,serif" font-size="6" fill="#8a7a68" text-anchor="middle" font-style="italic">Deep Learning venció al campeón mundial de Go</text>
+  <text x="100" y="182" font-family="'Special Elite',monospace" font-size="10" fill="#8b4513" text-anchor="middle">2016</text>
+</svg>

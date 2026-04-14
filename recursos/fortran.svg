@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><rect width="200" height="160" rx="6" fill="#f5e6c8"/><rect x="4" y="4" width="192" height="152" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+<rect x="20" y="10" width="160" height="110" rx="4" fill="#ede0c0" stroke="#556b2f" stroke-width="1.5"/>
+<text x="100" y="28" font-family="monospace" font-size="12" fill="#556b2f" text-anchor="middle" font-weight="bold">FORTRAN</text>
+<line x1="30" y1="34" x2="170" y2="34" stroke="#556b2f" stroke-width="0.5"/>
+<text x="30" y="52" font-family="monospace" font-size="9" fill="#5a3e28">  PROGRAM HELLO</text>
+<text x="30" y="66" font-family="monospace" font-size="9" fill="#5a3e28">  REAL X, Y, Z</text>
+<text x="30" y="80" font-family="monospace" font-size="9" fill="#722f37" font-weight="bold">  Z = X**2 + Y**2</text>
+<text x="30" y="94" font-family="monospace" font-size="9" fill="#5a3e28">  WRITE(*,*) Z</text>
+<text x="30" y="108" font-family="monospace" font-size="9" fill="#5a3e28">  END</text>
+<text x="100" y="140" font-family="Georgia,serif" font-size="8" fill="#5a3e28" text-anchor="middle" font-style="italic">Primer lenguaje de alto nivel — IBM 1957</text></svg>

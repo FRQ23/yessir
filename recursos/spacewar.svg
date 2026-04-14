@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><rect width="200" height="160" rx="6" fill="#f5e6c8"/><rect x="4" y="4" width="192" height="152" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+<circle cx="100" cy="72" r="55" fill="#3e2c1a" stroke="#5a3e28" stroke-width="2"/>
+<circle cx="100" cy="72" r="6" fill="#b8860b" opacity="0.7"/>
+<circle cx="100" cy="72" r="12" fill="none" stroke="#b8860b" stroke-width="0.5" stroke-dasharray="2,2"/>
+<polygon points="60,45 55,58 68,55" fill="none" stroke="#ede0c0" stroke-width="1.5"/>
+<polygon points="145,90 148,78 135,82" fill="none" stroke="#ede0c0" stroke-width="1.5"/>
+<line x1="68" y1="55" x2="80" y2="62" stroke="#ede0c0" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="135" y1="82" x2="118" y2="76" stroke="#ede0c0" stroke-width="0.5" stroke-dasharray="2,2"/>
+<g fill="#b8860b" opacity="0.6"><circle cx="80" cy="50" r="1.2"/><circle cx="120" cy="90" r="1.2"/><circle cx="70" cy="85" r="1.2"/><circle cx="130" cy="55" r="1.2"/><circle cx="90" cy="95" r="1.2"/><circle cx="115" cy="50" r="1.2"/></g>
+<text x="100" y="143" font-family="Georgia,serif" font-size="9" fill="#5a3e28" text-anchor="middle" font-weight="bold">Spacewar! — 1962</text>
+<text x="100" y="155" font-family="Georgia,serif" font-size="7" fill="#8a7a68" text-anchor="middle" font-style="italic">Steve Russell — MIT — PDP-1</text></svg>

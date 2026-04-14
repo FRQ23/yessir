@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><rect width="200" height="160" rx="6" fill="#f5e6c8"/><rect x="4" y="4" width="192" height="152" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+<rect x="10" y="55" width="180" height="35" rx="4" fill="#ede0c0" stroke="#722f37" stroke-width="1.5"/>
+<g stroke="#722f37" stroke-width="0.5"><line x1="46" y1="55" x2="46" y2="90"/><line x1="82" y1="55" x2="82" y2="90"/><line x1="118" y1="55" x2="118" y2="90"/><line x1="154" y1="55" x2="154" y2="90"/></g>
+<text x="28" y="78" font-family="monospace" font-size="18" fill="#5a3e28" text-anchor="middle">0</text>
+<text x="64" y="78" font-family="monospace" font-size="18" fill="#5a3e28" text-anchor="middle">1</text>
+<text x="100" y="78" font-family="monospace" font-size="18" fill="#722f37" text-anchor="middle" font-weight="bold">1</text>
+<text x="136" y="78" font-family="monospace" font-size="18" fill="#5a3e28" text-anchor="middle">0</text>
+<text x="172" y="78" font-family="monospace" font-size="18" fill="#5a3e28" text-anchor="middle">1</text>
+<path d="M88 45 L100 55 L112 45" fill="none" stroke="#722f37" stroke-width="2"/>
+<rect x="82" y="20" width="36" height="25" rx="4" fill="#ede0c0" stroke="#722f37" stroke-width="1.5"/>
+<text x="100" y="37" font-family="monospace" font-size="12" fill="#722f37" text-anchor="middle" font-weight="bold">q1</text>
+<text x="100" y="115" font-family="Georgia,serif" font-size="10" fill="#5a3e28" text-anchor="middle" font-weight="bold">Alan Turing ? 1936</text>
+<text x="100" y="135" font-family="Georgia,serif" font-size="7" fill="#8a7a68" text-anchor="middle" font-style="italic">On Computable Numbers</text></svg>

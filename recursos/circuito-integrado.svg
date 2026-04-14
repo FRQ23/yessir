@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="6" fill="#f5e6c8"/>
+  <rect x="6" y="6" width="188" height="188" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+  <text x="100" y="26" font-family="Georgia,serif" font-size="9" fill="#8b4513" text-anchor="middle" font-style="italic">Circuito Integrado</text>
+  <line x1="40" y1="32" x2="160" y2="32" stroke="#c49a6c" stroke-width="0.5"/>
+  <rect x="58" y="48" width="84" height="84" rx="3" fill="#ede0c0" stroke="#2c3e50" stroke-width="2"/>
+  <rect x="66" y="56" width="68" height="68" rx="2" fill="#e8d5b0" stroke="#2c3e50" stroke-width="0.5"/>
+  <line x1="72" y1="68" x2="100" y2="68" stroke="#2c3e50" stroke-width="1"/>
+  <line x1="100" y1="68" x2="100" y2="82" stroke="#2c3e50" stroke-width="1"/>
+  <line x1="100" y1="82" x2="125" y2="82" stroke="#2c3e50" stroke-width="1"/>
+  <line x1="80" y1="92" x2="120" y2="92" stroke="#722f37" stroke-width="1"/>
+  <line x1="80" y1="100" x2="80" y2="115" stroke="#2c3e50" stroke-width="1"/>
+  <rect x="88" y="74" width="8" height="5" rx="1" fill="#2c3e50" opacity="0.5"/>
+  <rect x="105" y="96" width="8" height="5" rx="1" fill="#722f37" opacity="0.5"/>
+  <circle cx="90" cy="106" r="3" fill="#b8860b" opacity="0.5"/>
+  <line x1="58" y1="68" x2="44" y2="68" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="58" y1="82" x2="44" y2="82" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="58" y1="96" x2="44" y2="96" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="58" y1="110" x2="44" y2="110" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="142" y1="68" x2="156" y2="68" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="142" y1="82" x2="156" y2="82" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="142" y1="96" x2="156" y2="96" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="142" y1="110" x2="156" y2="110" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="78" y1="48" x2="78" y2="34" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="100" y1="48" x2="100" y2="34" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="122" y1="48" x2="122" y2="34" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="78" y1="132" x2="78" y2="146" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="100" y1="132" x2="100" y2="146" stroke="#5a3e28" stroke-width="2"/>
+  <line x1="122" y1="132" x2="122" y2="146" stroke="#5a3e28" stroke-width="2"/>
+  <text x="100" y="162" font-family="Georgia,serif" font-size="7" fill="#5a3e28" text-anchor="middle" font-style="italic">Kilby (Nobel 2000) / Noyce</text>
+  <text x="100" y="182" font-family="'Special Elite',monospace" font-size="10" fill="#8b4513" text-anchor="middle">1958</text>
+</svg>

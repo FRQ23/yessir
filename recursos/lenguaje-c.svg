@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><rect width="200" height="160" rx="6" fill="#f5e6c8"/><rect x="4" y="4" width="192" height="152" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+<circle cx="100" cy="60" r="40" fill="none" stroke="#2c3e50" stroke-width="3.5"/>
+<text x="100" y="72" font-family="Georgia,serif" font-size="42" fill="#2c3e50" text-anchor="middle" font-weight="bold">C</text>
+<text x="100" y="120" font-family="Georgia,serif" font-size="9" fill="#5a3e28" text-anchor="middle">Dennis Ritchie — Bell Labs</text>
+<text x="100" y="140" font-family="Georgia,serif" font-size="7" fill="#8a7a68" text-anchor="middle" font-style="italic">Padre de C++, Java, Python, JavaScript — 1972</text></svg>

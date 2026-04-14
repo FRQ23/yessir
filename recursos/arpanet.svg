@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="6" fill="#f5e6c8"/>
+  <rect x="6" y="6" width="188" height="188" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+  <text x="100" y="26" font-family="Georgia,serif" font-size="9" fill="#8b4513" text-anchor="middle" font-style="italic">ARPANET — La Semilla de Internet</text>
+  <line x1="40" y1="32" x2="160" y2="32" stroke="#c49a6c" stroke-width="0.5"/>
+  <circle cx="60" cy="60" r="14" fill="#ede0c0" stroke="#2c3e50" stroke-width="2"/>
+  <circle cx="140" cy="60" r="14" fill="#ede0c0" stroke="#2c3e50" stroke-width="2"/>
+  <circle cx="55" cy="118" r="14" fill="#ede0c0" stroke="#2c3e50" stroke-width="2"/>
+  <circle cx="145" cy="118" r="14" fill="#ede0c0" stroke="#2c3e50" stroke-width="2"/>
+  <text x="60" y="63" font-family="monospace" font-size="6" fill="#2c3e50" text-anchor="middle" font-weight="bold">UCLA</text>
+  <text x="140" y="63" font-family="monospace" font-size="6" fill="#2c3e50" text-anchor="middle" font-weight="bold">SRI</text>
+  <text x="55" y="121" font-family="monospace" font-size="5.5" fill="#2c3e50" text-anchor="middle" font-weight="bold">UCSB</text>
+  <text x="145" y="121" font-family="monospace" font-size="5.5" fill="#2c3e50" text-anchor="middle" font-weight="bold">UTAH</text>
+  <line x1="74" y1="60" x2="126" y2="60" stroke="#8b4513" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="60" y1="74" x2="55" y2="104" stroke="#8b4513" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="140" y1="74" x2="145" y2="104" stroke="#8b4513" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="69" y1="118" x2="131" y2="118" stroke="#8b4513" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="70" y1="68" x2="136" y2="110" stroke="#c49a6c" stroke-width="1" stroke-dasharray="3,4"/>
+  <line x1="130" y1="68" x2="64" y2="110" stroke="#c49a6c" stroke-width="1" stroke-dasharray="3,4"/>
+  <text x="100" y="95" font-family="monospace" font-size="7" fill="#722f37" text-anchor="middle" font-weight="bold">"LO"</text>
+  <text x="100" y="150" font-family="Georgia,serif" font-size="7" fill="#5a3e28" text-anchor="middle" font-style="italic">29 Oct 1969 — Primer mensaje enviado</text>
+  <text x="100" y="164" font-family="Georgia,serif" font-size="6" fill="#8a7a68" text-anchor="middle">4 nodos — Conmutación de paquetes</text>
+  <text x="100" y="182" font-family="'Special Elite',monospace" font-size="10" fill="#8b4513" text-anchor="middle">1969</text>
+</svg>

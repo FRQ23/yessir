@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="6" fill="#f5e6c8"/>
+  <rect x="6" y="6" width="188" height="188" rx="4" fill="none" stroke="#c49a6c" stroke-width="1"/>
+  <text x="100" y="26" font-family="Georgia,serif" font-size="9" fill="#8b4513" text-anchor="middle" font-style="italic">Intel 4004 — Primer Microprocesador</text>
+  <line x1="40" y1="32" x2="160" y2="32" stroke="#c49a6c" stroke-width="0.5"/>
+  <rect x="58" y="48" width="84" height="84" rx="2" fill="#ede0c0" stroke="#556b2f" stroke-width="2"/>
+  <rect x="66" y="56" width="68" height="68" rx="1" fill="#e0d4b8" stroke="#556b2f" stroke-width="0.5"/>
+  <text x="100" y="82" font-family="monospace" font-size="10" fill="#556b2f" text-anchor="middle" font-weight="bold">intel</text>
+  <text x="100" y="96" font-family="monospace" font-size="13" fill="#722f37" text-anchor="middle" font-weight="bold">4004</text>
+  <text x="100" y="115" font-family="monospace" font-size="6" fill="#556b2f" text-anchor="middle">2300 transistores</text>
+  <line x1="72" y1="48" x2="72" y2="36" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="86" y1="48" x2="86" y2="36" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="100" y1="48" x2="100" y2="36" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="114" y1="48" x2="114" y2="36" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="128" y1="48" x2="128" y2="36" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="72" y1="132" x2="72" y2="144" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="86" y1="132" x2="86" y2="144" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="100" y1="132" x2="100" y2="144" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="114" y1="132" x2="114" y2="144" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="128" y1="132" x2="128" y2="144" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="58" y1="62" x2="46" y2="62" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="58" y1="76" x2="46" y2="76" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="58" y1="90" x2="46" y2="90" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="58" y1="104" x2="46" y2="104" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="58" y1="118" x2="46" y2="118" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="142" y1="62" x2="154" y2="62" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="142" y1="76" x2="154" y2="76" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="142" y1="90" x2="154" y2="90" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="142" y1="104" x2="154" y2="104" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="142" y1="118" x2="154" y2="118" stroke="#5a3e28" stroke-width="1.5"/>
+  <text x="100" y="162" font-family="Georgia,serif" font-size="6" fill="#8a7a68" text-anchor="middle" font-style="italic">Hoff, Faggin, Mazor — Intel, 740 kHz</text>
+  <text x="100" y="182" font-family="'Special Elite',monospace" font-size="10" fill="#8b4513" text-anchor="middle">1971</text>
+</svg>
